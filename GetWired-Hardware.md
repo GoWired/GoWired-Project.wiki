@@ -5,3 +5,9 @@ Modules available through [crowdfunding campaign](https://www.crowdsupply.com/do
 - [Getwired Ethernet Gateway](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Ethernet-Gateway)
 - [GetWired 2SSR Shield](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-2SSR-Shield)
 - [GetWired RGBW Shield](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-RGBW-Shield)
+
+Modules to be available in the future:
+- GetWired 4RelayDin Shield - four 16A / 230 VAC relays. Independent current sensor on every channel
+- GetWired heating Shield - 8-channel solid state relay board for controlling heating sections
+- GetWired I/O Shield - 8IN / 8OUT module for various tasks, including direct interfacing with alarm systems
+- GetWired Multisensor - Sensor-laden module which can work as a shield for MCU or as an I2C extension
