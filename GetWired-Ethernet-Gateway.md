@@ -1,0 +1,1 @@
+![Gateway pinout](https://github.com/feanor-anglin/GetWired-Project/blob/master/Images/Gateway_Pinout_notitle.jpg)
