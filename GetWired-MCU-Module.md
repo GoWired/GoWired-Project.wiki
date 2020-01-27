@@ -1,0 +1,1 @@
+![MCU pinout](https://github.com/feanor-anglin/GetWired-Project/blob/master/Images/MCU_Pinout_notitle.jpg)
