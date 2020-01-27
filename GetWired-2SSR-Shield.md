@@ -1,0 +1,1 @@
+![2SSR Shield pinout](https://github.com/feanor-anglin/GetWired-Project/blob/master/Images/2SSR_Pinout_notitle.jpg)
