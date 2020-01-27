@@ -1,1 +1,0 @@
-![Logo](https://github.com/feanor-anglin/GetWired-Project/blob/master/Images/GetWired.png)
