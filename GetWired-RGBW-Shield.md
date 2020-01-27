@@ -1,0 +1,1 @@
+![RGBW Shield pinout](https://github.com/feanor-anglin/GetWired-Project/blob/master/Images/RGBW_Pinout_notitle.jpg)
