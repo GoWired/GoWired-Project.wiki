@@ -67,7 +67,33 @@ Change these values according to the shield being used.
 - `DIMMING_INTERVAL` - duration of dimming interval, increase for slower dimming (default 10)
 - `DIMMING_TOGGLE_STEP` - Value to increase dimming percentage when using wall switch (default 20)
 
+### Roller Shutter
+- `RS_AUTO_CALIBRATION` - enables autocalibration of roller shutter after the first launch; before powering up the module for the first time, make sure that the roller shutter is also connected to mains; after powering up the module roller shutter should go upwards; after the calibration is finished it should be open
+- `PS_OFFSET` - power sensor offset (A); values smaller than this value will be considered as 0 A (default 0.2)
+- `CALIBRATION_SAMPLES` - number of calibration samples for roller shutter calibration (default 2)
+- `UP_TIME` - upwards movement duration; works only when autocalibration is disabled
+- `DOWN_TIME` - downwards movement duration; works only when autocalibration is disabled
 
+### Heating system section thermometer
+- `HEATING_SECTION_SENSOR` - every module on the same RS485 bus can report temperature values directly to a GetWired Heating Controller; define this to enable this feature
+- `MY_HEATING_CONTROLLER` - if `HEATING_SECTION_SENSOR` is defined, specify the Node ID number of the GetWired Heating Controller
+
+### Other
+- `INTERVAL` - interval value (ms) for reporting readings of some sensors (right now onboard and external temperature sensors, default 300000)
+- `INIT_DELAY` - value (ms) used to calculate a wait time during the initialization process (default 200)
+- `LOOP_TIME` - main loop wait time (default 100)
+
+## Output config
+In this section it is possible to configure some advanced options regarding outputs.
+
+### DOUBLE_RELAY
+- `RELAY_ID_1` - child ID of the first relay in 2SSR Shield (default 0)
+- `RELAY_ID_2` - child ID of the second relay in 2SSR Shield (default 1)
+- `RELAY_1` - pin of the first relay in 2SSR Shield (default *OUTPUT_PIN_1*)
+- `RELAY_2` - pin of the second relay in 2SSR Shield (default *OUTPUT_PIN_2*)
+- `BUTTON_1` - pin of the first button in 2SSR Shield (default *INPUT_PIN_1*)
+- `BUTTON_2` - pin of the second button in 2SSR Shield (default *INPUT_PIN_2*)
+- `NUMBER_OF_RELAYS` - do not modify
 
 
 
