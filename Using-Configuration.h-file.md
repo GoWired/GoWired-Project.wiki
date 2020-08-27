@@ -34,7 +34,7 @@ Selecting inputs; 0-4 can be defined.
 
 ### Onboard sensors
 - `POWER_SENSOR` - ACS712 analog current sensor; present on most GetWired Shields (2SSR, RGBW, 4RelayDin)
-- `INTERNAL_TEMP` - MCP9000 analog temperature sensor; present on 2SSR and RGBW shields; comment it out when using 4RelayDin Shield
+- `INTERNAL_TEMP` - MCP9700 analog temperature sensor; present on 2SSR and RGBW shields; comment it out when using 4RelayDin Shield
 
 ### External sensors
 - `EXTERNAL_TEMP` - external temperature/humidity sensor (DHT22 or SHT30)
