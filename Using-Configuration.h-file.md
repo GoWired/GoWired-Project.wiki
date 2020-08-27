@@ -84,16 +84,62 @@ Change these values according to the shield being used.
 - `LOOP_TIME` - main loop wait time (default 100)
 
 ## Output config
-In this section it is possible to configure some advanced options regarding outputs.
+In this section it is possible to configure some advanced output options.
 
-### DOUBLE_RELAY
-- `RELAY_ID_1` - child ID of the first relay in 2SSR Shield (default 0)
-- `RELAY_ID_2` - child ID of the second relay in 2SSR Shield (default 1)
-- `RELAY_1` - pin of the first relay in 2SSR Shield (default *OUTPUT_PIN_1*)
-- `RELAY_2` - pin of the second relay in 2SSR Shield (default *OUTPUT_PIN_2*)
-- `BUTTON_1` - pin of the first button in 2SSR Shield (default *INPUT_PIN_1*)
-- `BUTTON_2` - pin of the second button in 2SSR Shield (default *INPUT_PIN_2*)
-- `NUMBER_OF_RELAYS` - do not modify
+### IDs
+Child IDs of output sensors should not be modified
+- `RELAY_ID_1` - `RELAY_ID_4` - child IDs of relays (2SSR and 4RelayDin shields)
+- `RS_ID` - child ID of roller shutter
+- `DIMMER_ID` - child ID of all dimmers (1-channel, RGB, RGBW)
+
+### Pins
+- `RELAY_1` - `RELAY_4` - microcontroller pins assigned to those relays
+- `BUTTON_1`, `BUTTON_2` - microcontroller pins assigned to buttons related to the relays
+- `LED_PIN_1` - `LED_PIN_4` - microcontroller pins assigned to RGBW outputs
+
+### Other
+- `NUMBER_OF_RELAYS`, `NUMBER_OF_CHANNELS` - total number of outputs, should not be changed
+- `FIRST_INPUT_ID` - next 'free' child ID to be used when defining inputs
+
+## Input config
+In this section it is possible to configure some advanced input options.
+
+### Digital inputs INPUT_1 - INPUT_4
+- `INPUT_ID_1` - `INPUT_ID_4` - child IDs of the inputs; should not be modified
+- `PIN_1` - `PIN_4` - microcontroller pins assigned to the input; can be modified if necessary
+- `PULLUP_1` - `PULLUP_4` - define to enable built-in pull-up resistor for the corresponding input (necessary for door/window sensors and buttons, defined by default)
+- `NUMBER_OF_INPUTS` - total number of inputs, should not be changed
+
+### Special Button
+Special Button is a sensor which sends a message to the controller (logical 1) after a long press (holding a button pressed for more than 1s) performed on any relay related button (or dimmer related connected to D2). It is defined by default. Value sent to the controller could be used e.g. as a trigger in automations.
+- `SPECIAL_BUTTON` - comment out to disable Special Button feature
+- `SPECIAL_BUTTON_ID` - Special Button child ID
+
+### Power sensor
+- `PS_ID` - power sensor child ID; when using 4RelayDin Shield, there are 4 power sensors with 4 different IDs
+- `PS_PIN` - power sensor pin; 4 different pins when using 4RelayDin Shield
+
+### Built-in thermometer
+- `IT_ID` - built-in thermometer child ID
+- `IT_PIN` - built-in thermometer pin (2SSR and RGBW shields use different pins for `IT_PIN`)
+
+### External thermometer
+- `ETT_ID` - child ID for temperature sensor
+- `ETH_ID` - child ID for humidity sensor
+- `DHT22` - define to use DHT22 temp&hum sensor; to use it also `ET_PIN` should be defined
+- `SHT30` - define to use SHT30 temp&hum sensor
+
+## Error reporting
+This section covers actually not only reporting errors to the controller, but also setting up some very important security procedures built in the software. It is strongly recommended not to change anything about `ERROR_REPORTING` definition.
+- `ES_ID` - child ID of 'Electrical Status' sensor, which turns off the outputs in case of measuring to big current
+- `TS_ID` - child ID of 'Thermal Status' sensor, which turns off the outputs in case of measuring to high temperature
+- `ETS_ID` - child ID of 'External Thermometer Status' sensor, which informs controller about error codes from the DHT22 thermometer; can be disabled safely
+
+### RS485 debug
+It is possible to send some debug prints through the RS485 bus. This feature could be useful for advanced users. The prints appear in the controller under the child ID `DEBUG_ID`.
+
+## EEPROM
+This section configures the EEPROM addresses used by the software. Should not be changed.
 
 
 
