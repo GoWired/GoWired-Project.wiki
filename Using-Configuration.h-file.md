@@ -26,6 +26,55 @@ Selecting output mode; only one mode can be defined at a time.
 - `RGBW` - use with RGBW Shield; 4-channel LED dimmer (use with RGBW LED tapes); dedicated buttons D2, D3
 
 ### Input config
+Selecting inputs; 0-4 can be defined.
+- `INPUT_1` - input assigned by default to pin D4
+- `INPUT_2` - input assigned by default to pin A3; cannot be defined without INPUT_1
+- `INPUT_3` - input assigned by default to pin A1; cannot be defined without INPUT_2
+- `INPUT_4` - input assigned by default to pin A2; cannot be defined without INPUT_3
+
+### Onboard sensors
+- `POWER_SENSOR` - ACS712 analog current sensor; present on most GetWired Shields (2SSR, RGBW, 4RelayDin)
+- `INTERNAL_TEMP` - MCP9000 analog temperature sensor; present on 2SSR and RGBW shields; comment it out when using 4RelayDin Shield
+
+### External sensors
+- `EXTERNAL_TEMP` - external temperature/humidity sensor (DHT22 or SHT30)
+
+## MCU Pin Definitions
+In this section it is possible to make changes to default MCU pin configuration, but it is not recommended.
+
+## Various Definitions
+### General
+Usually there is no need to change these values.
+- `RELAY_ON` - defines what value to use when turning relays on (default *HIGH*)
+- `RELAY_OFF` - defines what value to use when turning relays off (default *LOW*)
+
+### Internal temperature sensor
+Usually there is no need to change these values.
+- `MVPERC` - mV per degree celcius (default 10)
+- `ZEROVOLTAGE` - voltage output of temperature sensor for 0C in mV (default 500)
+- `MAX_TEMPERATURE` - maximum temperature the module can achieve before turning off the outputs and reporting error (default 85)
+
+### Power Sensor
+Change these values according to the shield being used.
+- `MAX_CURRENT` - maximum current (A) the module can handle before turning off the outputs and reporting error (defaults: 2SSR - 3, RGBW - 10, 4RelayDin - 16)
+- `POWER_MEASURING_TIME` - period of time (ms) during which the power sensor measures current (deafult 20)
+- `MVPERAMP` - mV per 1A (defaults: 2SSR - 185, RGBW - 100, 4RelayDin - 73.3)
+- `RECEIVER_VOLTAGE` - voltage (V) of the receiver for power usage calculations
+- `COFSI` - value of cos(fi) for a given load: resistive load - 1, LED - 0.4-0.99
+
+### Dimmer
+- `DIMMING_STEP` - size of dimming step; increase for faster, less smooth dimming (default 1)
+- `DIMMING_INTERVAL` - duration of dimming interval, increase for slower dimming (default 10)
+- `DIMMING_TOGGLE_STEP` - Value to increase dimming percentage when using wall switch (default 20)
+
+
+
+
+
+
+
+
+
 
 
 
