@@ -2,14 +2,15 @@
 Configuration.h is meant to keep all the definitions in one place and therefore make the configuration process easier and faster. There are some more important definitions (which usually has to be defined) - they will be highlighted with **bold**.
 
 ## Identification
+These values are used by the module to present itself to the controller (Domoticz, Home Assistant, etc.). 
 - **`MY_NODE_ID`** (Node ID) – a unique number, extremely important to define, range 1-255 (every module on the same RS485 bus must have an unique Node ID number)
 - `SN` (Sketch Name) - keep it short and distinctive
-- `SV` (Sketch Version) - has no effect.
+- `SV` (Sketch Version) - technically, should be incremented with every change of the sketch
 
 ## Transmission settings
 - **`MY_RS485`** - enables RS485 transport layer
 - **`MY_RS485_DE_PIN`** - defines an ATmega pin responsible for enabling the RS485 transceiver (default 7)
-- **`MY_RS485_BAUD_RATE`** - sets RS485 transmission baud rate (default 57600)
+- **`MY_RS485_BAUD_RATE`** - sets RS485 transmission baud rate, must be the same on every module connected to the same gateway (default 57600)
 - **`MY_RS485_HWSERIAL`** - enables hardware serial (default *Serial*)
 - `MY_RS485_SOH_COUNT` - helps avoiding collisions (default 3)
 - `MY_OTA_FIRMWARE_FEATURE` - enables firmware-over-the-wire updates (defined by default)
@@ -89,8 +90,8 @@ In this section it is possible to configure some advanced output options.
 ### IDs
 Child IDs of output sensors should not be modified
 - `RELAY_ID_1` - `RELAY_ID_4` - child IDs of relays (2SSR and 4RelayDin shields)
-- `RS_ID` - child ID of roller shutter
-- `DIMMER_ID` - child ID of all dimmers (1-channel, RGB, RGBW)
+- `RS_ID` - child ID of roller shutter (2SSR Shield)
+- `DIMMER_ID` - child ID of all dimmers (1-channel, RGB, RGBW; RGBW Shield)
 
 ### Pins
 - `RELAY_1` - `RELAY_4` - microcontroller pins assigned to those relays
