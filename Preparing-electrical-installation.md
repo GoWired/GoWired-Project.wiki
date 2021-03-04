@@ -4,7 +4,7 @@ GetWired recommends decentralized architecture, that is, installing GetWired mod
 ## RS485 Bus
 
 ### Bus cable
-Though a standard twisted pair cat. 5e wire is capable of serving as GetWired Bus, we recommend using EIB/KNX data transmission **2x2x0.8 mm^2** wire. 
+Though a standard twisted pair cat. 5e wire is capable of serving as GetWired Bus, we recommend using EIB/KNX data transmission **2x2x0.8 mm** wire. 
 
 ### Bus requirements
 
