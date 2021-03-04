@@ -1,7 +1,7 @@
 A microcontroller and RS485 transceiver board, with Molex connectors for I/O, compatible with a variety of shields. Supports Firmware Over The Wire feature and supports various peripherals, such as buttons, digital & analog sensors.
 
 ## Technical Specification:
-- ATmega328pb microcontroller with 8 MHz oscillator,
+- ATMEGA328PB microcontroller with 8 MHz oscillator,
 - ST3485EBDR for RS485 wired bus communication (working on hardware serial, pin 0 & 1),
 - 64 kb external flash for FOTW updates,
 - 12-pin interface for shields (2.0 mm pitch),
