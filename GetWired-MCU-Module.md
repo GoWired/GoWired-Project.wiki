@@ -2,7 +2,7 @@ A microcontroller and RS485 transceiver board, with Molex connectors for I/O, co
 
 ## Technical Specification:
 - ATMEGA328PB microcontroller with 8 MHz oscillator,
-- ST3485EBDR for RS485 wired bus communication (working on hardware serial, pin 0 & 1),
+- ST3485EBDR RS485 transceiver working on hardware serial ports for greater speed and reliability,
 - 64 kb external flash for FOTW updates,
 - 12-pin interface for shields (2.0 mm pitch),
 - 6 different connector interfaces (1.25 pitch) such as AVRSPI, 1Wire, I2C, Analog I/O pins, Digital I/O pins for buttons/binary sensors,
