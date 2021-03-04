@@ -1,13 +1,16 @@
 GetWired is all about hardware. Some details below.
 
-Modules available through [crowdfunding campaign](https://www.crowdsupply.com/domatic/getwired):
+[Crowdfunded modules](https://www.crowdsupply.com/domatic/getwired) now available also at [Mouser](https://pl.mouser.com/Search/Refine?Keyword=getwired):
 - [GetWired MCU Module](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-MCU-Module)
 - [Getwired Ethernet Gateway](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Ethernet-Gateway)
 - [GetWired 2SSR Shield](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-2SSR-Shield)
 - [GetWired RGBW Shield](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-RGBW-Shield)
 
-Modules to be available in the future:
-- GetWired 4RelayDin Shield - four 16A / 230 VAC relays. Independent current sensor on every channel
-- GetWired heating Shield - 8-channel solid state relay board for controlling heating sections
-- GetWired I/O Shield - 8IN / 8OUT module for various tasks, including direct interfacing with alarm systems
+Designs in progress:
+- GetWired Ethernet Gateway v2 - redesigned, multiprotocol gateway with powerful ATSAMD21 processor and W5500 Ethernet controller
+- GetWired 8RelayDin Shield - 8x 5 A / 230 V AC SPDT relays; 8x digital inputs
 - GetWired Multisensor - Sensor-laden module which can work as a shield for MCU or as an I2C extension
+- GetWired 4RelayDin Shield - four 16A / 230 V AC relays; independent current sensor on every channel
+- GetWired 2EOL Shield - 8x 2EOL input for security sensors
+- GetWired I/O Shield - 8IN / 8OUT module for various tasks, including direct interfacing with security systems
+- GetWired Heating Shield - 8-channel solid state relay board for controlling heating sections
