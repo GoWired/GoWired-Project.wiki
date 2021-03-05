@@ -7,7 +7,15 @@ Thank you for your interest in our project. Below you will find some useful info
 GetWired is an open source (software + partially hardware) project focusing on providing an affordable and easy to use solution for WIRED home automation. For some basic information have a look [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Basics).
 
 ## GetWired Hardware
-The list of currently available modules is [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Available-GetWired-Modules). List of designs in progress - [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Designs-in-progress).
+GetWired is all about hardware. Some details below.
+
+[Crowdfunded modules](https://www.crowdsupply.com/domatic/getwired) now available also at [Mouser](https://www2.mouser.com/Search/Refine?Keyword=getwired):
+- [GetWired MCU Module](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-MCU-Module)
+- [Getwired Ethernet Gateway](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Ethernet-Gateway)
+- [GetWired 2SSR Shield](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-2SSR-Shield)
+- [GetWired RGBW Shield](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-RGBW-Shield)
+
+List of designs in progress - [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Designs-in-progress).
 
 Currently we run no crowdfunding campaigns. 
 
