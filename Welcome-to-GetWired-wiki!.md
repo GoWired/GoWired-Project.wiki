@@ -4,7 +4,7 @@ Thank you for your interest in our project. Below you will find some useful info
 For some basic information about GetWired have a look [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Basics).
 
 ## GetWired Hardware
-The list of currently available modules is [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Hardware). List of designs in progress - [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Designs-in-progress).
+The list of currently available modules is [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Available-GetWired-Modules). List of designs in progress - [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Designs-in-progress).
 
 Currently we run no crowdfunding campaigns. 
 
