@@ -1,5 +1,3 @@
-# Welcome to GetWired wiki!
-
 Thank you for your interest in our project. Below you will find some useful information which will help you utilize it. This wiki is a work in progress, so it is expected to grow over time. In case you think something should be described here (and it is not) please contact us.
 
 ## GetWired Basics
