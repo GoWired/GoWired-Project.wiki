@@ -15,4 +15,5 @@ Currently we run no crowdfunding campaigns.
 [Preparing electrical installation](https://github.com/feanor-anglin/GetWired-Project/wiki/Preparing-electrical-installation)
 
 ## Software instructions
-[Using Configuration.h file](https://github.com/feanor-anglin/GetWired-Project/wiki/Using-Configuration.h-file)
+- [Preparing IDE](https://github.com/feanor-anglin/GetWired-Project/wiki/Preparing-IDE)
+- [Using Configuration.h file](https://github.com/feanor-anglin/GetWired-Project/wiki/Using-Configuration.h-file)
