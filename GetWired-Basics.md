@@ -1,4 +1,4 @@
-## What is a GetWired module capable of
+## Single GetWired module in a glimpse
 
 ![GetWired Idea](https://github.com/feanor-anglin/GetWired-Project/blob/master/Images/MCU%20handbook%20en.jpg)
 
