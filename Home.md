@@ -1,6 +1,17 @@
 # Welcome to GetWired wiki!
 
-### [GetWired Basics](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Basics)
-### [GetWired Hardware](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Hardware)
-### [Preparing electrical installation](https://github.com/feanor-anglin/GetWired-Project/wiki/Electrical-installation-issues)
-### [Using Configuration.h file](https://github.com/feanor-anglin/GetWired-Project/wiki/Using-Configuration.h-file)
+Thank you for your interest in our project. Below you will find some useful information which will help you utilize it. This wiki is a work in progress, so it is expected to grow over time. In case you think something should be described here (and it is not) please contact us.
+
+## GetWired Basics
+For some basic information about GetWired have a look [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Basics).
+
+## GetWired Hardware
+The list of currently available modules is [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Hardware). List of designs in progress - [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Designs-in-progress).
+
+Currently we run no crowdfunding campaigns. 
+
+## Installing GetWired
+[Preparing electrical installation](https://github.com/feanor-anglin/GetWired-Project/wiki/Electrical-installation-issues)
+
+## Software instructions
+[Using Configuration.h file](https://github.com/feanor-anglin/GetWired-Project/wiki/Using-Configuration.h-file)
