@@ -12,7 +12,7 @@ The list of currently available modules is [here](https://github.com/feanor-angl
 Currently we run no crowdfunding campaigns. 
 
 ## Installing GetWired
-[Preparing electrical installation](https://github.com/feanor-anglin/GetWired-Project/wiki/Electrical-installation-issues)
+[Preparing electrical installation](https://github.com/feanor-anglin/GetWired-Project/wiki/Preparing-electrical-installation)
 
 ## Software instructions
 [Using Configuration.h file](https://github.com/feanor-anglin/GetWired-Project/wiki/Using-Configuration.h-file)
