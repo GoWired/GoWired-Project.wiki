@@ -1,5 +1,8 @@
 Thank you for your interest in our project. Below you will find some useful information which will help you utilize it. This wiki is a work in progress, so it is expected to grow over time. In case you think something should be described here (and it is not) please contact us.
 
+![Gateway + modules](https://github.com/feanor-anglin/GetWired-Project/blob/master/Images/image.png)
+
+
 ## GetWired Basics
 For some basic information about GetWired have a look [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Basics).
 
