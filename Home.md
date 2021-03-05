@@ -17,3 +17,4 @@ Currently we run no crowdfunding campaigns.
 ## Software instructions
 - [Preparing IDE](https://github.com/feanor-anglin/GetWired-Project/wiki/Preparing-IDE)
 - [Using Configuration.h file](https://github.com/feanor-anglin/GetWired-Project/wiki/Using-Configuration.h-file)
+- [Configuring software for the Gateway](https://github.com/feanor-anglin/GetWired-Project/wiki/Configuring-software-for-the-Gateway)
