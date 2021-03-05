@@ -18,4 +18,8 @@ To flash firmware to GetWired modules we recommend to add [MiniCore](https://git
 - Compiler LTO: LTO enabled (especially important for GetWired Ethernet Gateway)
 - Variant: 328PB
 
+## Setting up USBasp v2.0 programmer
+If you are a Windows user, you will also have to install some additional software for the GetWired programmer. For both software and instructions, visit [this](https://www.fischl.de/usbasp/) website.
+
+## Important remark
 Always make sure to use the latest versions of all the above mentioned software, unless specified otherwise.
