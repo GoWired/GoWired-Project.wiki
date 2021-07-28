@@ -1,7 +1,6 @@
-- GetWired Ethernet Gateway v2 - redesigned, multiprotocol gateway with powerful ATSAMD21 processor, W5500 Ethernet controller and an e-ink display
-- GetWired 8RelayDin Shield - 8x 5 A / 230 V AC SPDT relays; 8x digital inputs
-- GetWired Multisensor - Sensor-laden module which can work as a shield for MCU or as an I2C extension
-- GetWired 4RelayDin Shield - 4x 16A / 230 V AC relays; independent current sensor on every channel
-- GetWired 2EOL Shield - 8x 2EOL input for security sensors
-- GetWired I/O Shield - 8IN / 8OUT module for various tasks, including direct interfacing with security systems
-- GetWired Heating Shield - 8-channel solid state relay board for controlling heating sections
+- Multiprotocol Gateway - redesigned, multiprotocol gateway (2x RS485, CAN, USB) with powerful ATSAMD21 processor, W5500 Ethernet controller and an e-ink display
+- 8RelayDin Shield - 8x 5 A / 230 V AC SPDT relays; 8x digital inputs
+- Multisensor - Sensor-laden module which can work as a shield for MCU or as an I2C extension
+- 4RelayDin Shield - 4x 16A / 230 V AC relays; independent current sensor on every channel
+- 2EOL Shield - 8x 2EOL input for security sensors
+- I/O Shield - 8IN / 8OUT module for various tasks, including direct interfacing with security systems
