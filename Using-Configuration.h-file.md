@@ -76,8 +76,8 @@ Change these values according to the shield being used.
 - `DOWN_TIME` - downwards movement duration; works only when autocalibration is disabled
 
 ### Heating system section thermometer
-- `HEATING_SECTION_SENSOR` - every module on the same RS485 bus can report temperature values directly to a GetWired Heating Controller; define this to enable this feature
-- `MY_HEATING_CONTROLLER` - if `HEATING_SECTION_SENSOR` is defined, specify the Node ID number of the GetWired Heating Controller
+- `HEATING_SECTION_SENSOR` - every module on the same RS485 bus can report temperature values directly to a Heating Controller; define this to enable this feature
+- `MY_HEATING_CONTROLLER` - if `HEATING_SECTION_SENSOR` is defined, specify the Node ID number of the Heating Controller
 
 ### Other
 - `INTERVAL` - interval value (ms) for reporting readings of some sensors (right now onboard and external temperature sensors, default 300000)
