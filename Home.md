@@ -4,7 +4,7 @@ Thank you for your interest in our project. Below you will find some useful info
 
 
 ## GoWired Basics
-GoWired is an open source (software + partially hardware) project providing an affordable and easy to use solution for WIRED home automation. For some basic information have a look [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GetWired-Basics).
+GoWired is an open source (software + partially hardware) project providing an affordable and easy to use solution for WIRED home automation. For some basic information have a look [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GoWired-Basics).
 
 ## GoWired Hardware
 GoWired is all about hardware. Some details below.
