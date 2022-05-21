@@ -17,8 +17,6 @@ GoWired is all about hardware. Some details below.
 
 List of designs in progress - [here](https://github.com/feanor-anglin/GetWired-Project/wiki/Designs-in-progress).
 
-Currently we run no crowdfunding campaigns. 
-
 ## Software instructions
 - [Preparing IDE](https://github.com/feanor-anglin/GetWired-Project/wiki/Preparing-IDE)
 - [Using Configuration.h file](https://github.com/feanor-anglin/GetWired-Project/wiki/Using-Configuration.h-file)
