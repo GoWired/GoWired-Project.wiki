@@ -6,6 +6,18 @@ Thank you for your interest in our project. Below you will find some useful info
 ## GoWired Basics
 GoWired is an open source (software + partially hardware) project providing an affordable and easy to use solution for WIRED home automation. For some basic information have a look [here](https://github.com/feanor-anglin/GetWired-Project/wiki/GoWired-Basics).
 
+## GoWired features
+GoWired modules and software functionalities:
+- FOTW firmware updates
+- AVR watchdog
+- Plug&Play compatibility with Home Assistant
+- Built-in temperature & current sensors
+- Thermal & electrical software fuses
+- Inputs: short press, long press, debounce, inverted logic for NC inputs
+- Features related to LED dimmers
+- Features related to Blinds & shutters
+- Gateway uplink testing
+
 ## GoWired Hardware
 GoWired is all about hardware. Some details below.
 
