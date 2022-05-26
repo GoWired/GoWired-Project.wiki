@@ -8,7 +8,7 @@ GoWired is an open source (software + partially hardware) project providing an a
 
 ## GoWired features
 GoWired modules and software functionalities:
-- FOTW firmware updates
+- [FOTW firmware updates](https://github.com/GoWired/GoWired-Project/wiki/FOTW)
 - AVR watchdog
 - Plug&Play compatibility with Home Assistant
 - Built-in temperature & current sensors
