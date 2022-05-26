@@ -14,9 +14,12 @@ GoWired modules and software functionalities:
 - Built-in temperature & current sensors
 - Thermal & electrical software fuses
 - Inputs: short press, long press, debounce, inverted logic for NC inputs
-- Features related to LED dimmers
-- Features related to Blinds & shutters
-- Gateway uplink testing
+- Touch buttons (GoWired Touch)
+- Features of LED dimmers
+- Features of Blinds & shutters
+- Features of Gateway
+- Features of 8RelayDin
+- Features of Heating Controller
 
 ## GoWired Hardware
 GoWired is all about hardware. Some details below.
