@@ -11,7 +11,7 @@ GoWired modules and software functionalities:
 - [FOTW firmware updates](https://github.com/GoWired/GoWired-Project/wiki/FOTW)
 - [AVR watchdog](https://github.com/GoWired/GoWired-Project/wiki/WDT)
 - [Plug&Play compatibility with Home Assistant](https://github.com/GoWired/GoWired-Project/wiki/Home-Assistant-compatibility)
-- Built-in temperature & current sensors
+- [Built-in temperature & current sensors](https://github.com/GoWired/GoWired-Project/wiki/Built-in-Sensors)
 - Thermal & electrical software fuses
 - Inputs: short press, long press, debounce, inverted logic for NC inputs
 - Touch buttons (GoWired Touch)
