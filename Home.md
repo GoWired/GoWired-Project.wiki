@@ -7,7 +7,6 @@ GoWired is an open source (software + partially hardware) project providing an a
 
 ## GoWired features
 GoWired modules and software functionalities:
-
 - [FOTW firmware updates](https://github.com/GoWired/GoWired-Project/wiki/main#FOTW)
 - [AVR watchdog](https://github.com/GoWired/GoWired-Project/wiki/main#WDT)
 - [Plug&Play compatibility with Home Assistant](https://github.com/GoWired/GoWired-Project/wiki/main#Home-Assistant-compatibility)
@@ -17,7 +16,6 @@ GoWired modules and software functionalities:
 - [Features of LED dimmers](https://github.com/GoWired/GoWired-Project/wiki/main#Dimmers-features)
 - [Features of Blinds & shutters](https://github.com/GoWired/GoWired-Project/wiki/main#Shutters-handling)
 - [Features of Gateways](https://github.com/GoWired/GoWired-Project/wiki/main#Gateway-software)
-
 - [Features of 8RelayDin Shield](https://github.com/GoWired/GoWired-Project/wiki/main#8RelayDin-software)
 - [Features of Heating Controller](https://github.com/GoWired/GoWired-Project/wiki/main#Heating-Controller-software)
 
