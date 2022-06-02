@@ -132,6 +132,9 @@ DIN rail shields are intended to handle loads in a central point of your install
 ### GoWired Touch
 GoWired Touch is our newest project which was developed in 2021. GoWired Touch modules combine together a touch wall switch with a wired home automation module. The architecture is analogous to our previous project, so every module consists of an MCU (this time with built-in touch sensors) and a shield. Every module can work as 1-pole or 2-pole with lighting, blinds/shutters or as a LED dimmer. This project also introduces our new approach to user experience – it will not need to be programmed by the user: all important configuration will be done by selecting options through dip switches. A possibility of reflashing the Touch MCUs will be still present though.
 To work as a regular switch, GoWired Touch will utilize a fingerprint resistant, mat glass panel provided by our partner in 2 color variants: black and white. Multi-modules glass panels (up to 4) will also be available, as well as panels combining switches and sockets.
+
+![GoWired-Touch ](https://github.com/GoWired/GoWired-Project/blob/master/Images/obraz_2022-06-02_145021676.png)
+
 #### GoWired Touch MCU
 #### GoWired Touch 2Relay Shield
 #### GoWired Touch RGBW Shield
