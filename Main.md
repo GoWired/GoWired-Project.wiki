@@ -1,4 +1,3 @@
-# Main
 The main wiki page contains all the information present in this wiki. Please refer to the home page to navigate it easily.
 ## GoWired basics
 GoWired is an open source (software + partially hardware) project providing an affordable and easy to use solution for WIRED home automation.
